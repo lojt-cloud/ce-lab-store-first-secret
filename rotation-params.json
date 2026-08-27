@@ -1,0 +1,6 @@
+[
+  {"ParameterKey": "functionName", "ParameterValue": "lab5-rotation-fn"},
+  {"ParameterKey": "vpcSecurityGroupIds", "ParameterValue": "sg-0d97f11094b09c6be"},
+  {"ParameterKey": "vpcSubnetIds", "ParameterValue": "subnet-0747a4fd62ed6ba47,subnet-01e1e9976b04de3ca"},
+  {"ParameterKey": "endpoint", "ParameterValue": "https://secretsmanager.us-east-1.amazonaws.com"}
+]
